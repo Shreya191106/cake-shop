@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cake Delight</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">Cake Delight</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Fresh & Delicious Cakes</h1>
+      <p>Made with love every day</p>
+      <a href="#menu" class="btn">See Our Cakes</a>
+    </div>
+  </section>
+
+  <section id="menu" class="menu-section">
+    <h2>Our Cakes</h2>
+    <div class="menu-grid">
+      <div class="cake-card">
+        <img src="https://via.placeholder.com/200" alt="Chocolate Cake" />
+        <h3>Chocolate Cake</h3>
+        <p>$15.00</p>
+      </div>
+      <div class="cake-card">
+        <img src="https://via.placeholder.com/200" alt="Red Velvet" />
+        <h3>Red Velvet</h3>
+        <p>$18.00</p>
+      </div>
+      <div class="cake-card">
+        <img src="https://via.placeholder.com/200" alt="Strawberry Shortcake" />
+        <h3>Strawberry Shortcake</h3>
+        <p>$14.00</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+      <p id="formResponse"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Cake Delight. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
